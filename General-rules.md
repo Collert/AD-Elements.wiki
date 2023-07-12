@@ -1,0 +1,1 @@
+Generally, every HTML component has been already styled for you. If you wish to omit styling of any one particular component, you will have to add the `no-style` class to it.

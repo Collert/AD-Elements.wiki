@@ -23,7 +23,7 @@ Alternatively, `<button class="error">This is a .success button</button>` will c
 
 Read more about utility colours.
 ## Link buttons 
-You can style your `<a>` tags to look like buttons as well. Read how.
+You can also style your `<a>` tags to look like buttons. [Read how](https://github.com/Collert/AD-Elements/wiki/Links#button-links).
 ## Button structures
 * Button row
 * Button column

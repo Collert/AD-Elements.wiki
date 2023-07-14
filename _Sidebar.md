@@ -7,5 +7,6 @@
 # Components
 * [Buttons](https://github.com/Collert/AD-Elements/wiki/Buttons)
 * [Links](https://github.com/Collert/AD-Elements/wiki/Links)
+* [Dialogs](https://github.com/Collert/AD-Elements/wiki/Dialogs)
 
 # Prefabs

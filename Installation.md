@@ -2,7 +2,7 @@ To add the library to your project, we recommend utilizing the CSS layers featur
 ```css
 @layer ADE, my-styles;
 
-@import url("https://raw.githubusercontent.com/Collert/AD-Elements/master/main.css") layer(ADE);
+@import url("https://cdn.jsdelivr.net/gh/Collert/AD-Elements@master/main.css") layer(ADE);
 @import "/path/to/your/stylesheet.css" layer(my-styles);
 ```
 Afterwards, link this layers file as the main stylesheet in your HTML
